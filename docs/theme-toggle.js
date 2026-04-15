@@ -14,6 +14,9 @@ function toggleTheme() {
     updateToggleIcon();
 }
 
+// expose for docs/demo usage
+window.toggleTheme = toggleTheme;
+
 function updateToggleIcon() {
     const btn = document.querySelector('.theme-toggle');
     if (!btn) return;

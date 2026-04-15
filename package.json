@@ -6,10 +6,18 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "lint": "eslint . --ext .ts,.js --config .eslintrc.cjs --fix",
+    "lint:ci": "eslint . --ext .ts,.js --config .eslintrc.cjs",
+    "format": "prettier --write ."
   },
   "dependencies": {
     "@astrojs/node": "^9.4.6",
     "astro": "^5.14.4"
+  },
+  "devDependencies": {
+    "eslint": "^8.46.0",
+    "@typescript-eslint/parser": "^6.1.0",
+    "@typescript-eslint/eslint-plugin": "^6.1.0"
   }
 }
